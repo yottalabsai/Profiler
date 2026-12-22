@@ -317,3 +317,5 @@ See **[`examples/conv_block/`](examples/conv_block/)** for a complete walkthroug
 ## Version
 
 `0.1.0` — see `pyproject.toml`.
+
+<!-- doc sync check -->
